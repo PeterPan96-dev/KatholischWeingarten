@@ -552,10 +552,114 @@
   "description": "Gottesdienste Weingarten – Adolf-Gröber-Haus\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
  },
  {
-  "uid": "e9a42e14558665726602@gottesdienste-ics",
+  "uid": "ebcc9af7101aca5b84d0@gottesdienste-ics",
   "start": "2026-12-05T18:30:00+01:00",
   "end": "2026-12-05T19:30:00+01:00",
-  "summary": "Wort-Gottes-Feier zum Sonntag mit Kommunion (Hl. Geist)",
+  "summary": "Wort-Gottes-Feier zum Sonntag mit Kommunion, begleitet vom Querflötenensemble „Flautinas“ (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "fe05af112610ef2bd17e@gottesdienste-ics",
+  "start": "2026-12-06T09:00:00+01:00",
+  "end": "2026-12-06T10:00:00+01:00",
+  "summary": "Eucharistiefeier mit Aussendung der Herbergssuche (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n2. Adventssonntag / Hl. Nikolaus, Bischof von Myra\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "1c7fcc870afe8433225a@gottesdienste-ics",
+  "start": "2026-12-06T10:30:00+01:00",
+  "end": "2026-12-06T11:30:00+01:00",
+  "summary": "Eucharistiefeier (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\n2. Adventssonntag / Hl. Nikolaus, Bischof von Myra\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "4b2e228559fde4f60185@gottesdienste-ics",
+  "start": "2026-12-06T10:30:00+01:00",
+  "end": "2026-12-06T11:30:00+01:00",
+  "summary": "Kindergottesdienst im Gemeindehaus (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\n2. Adventssonntag / Hl. Nikolaus, Bischof von Myra\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "955d5a68cf7141529e04@gottesdienste-ics",
+  "start": "2026-12-06T17:00:00+01:00",
+  "end": "2026-12-06T18:00:00+01:00",
+  "summary": "Besinnliche Stunde zum Advent (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n2. Adventssonntag / Hl. Nikolaus, Bischof von Myra\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "c62c42a839bf12acce41@gottesdienste-ics",
+  "start": "2026-12-06T18:30:00+01:00",
+  "end": "2026-12-06T19:30:00+01:00",
+  "summary": "Abendmesse mit Flötenmusik. (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n2. Adventssonntag / Hl. Nikolaus, Bischof von Myra\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "2276549372abda957c17@gottesdienste-ics",
+  "start": "2026-12-08T18:30:00+01:00",
+  "end": "2026-12-08T19:30:00+01:00",
+  "summary": "Feierliche Abendmesse im Kerzenschein. Musik für Orgel und Cello (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nHochfest Mariä Empfängnis\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "dea9db00cd597cdd7531@gottesdienste-ics",
+  "start": "2026-12-08T18:30:00+01:00",
+  "end": "2026-12-08T19:30:00+01:00",
+  "summary": "Abendmesse (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nHochfest Mariä Empfängnis\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "99058919700835d714e8@gottesdienste-ics",
+  "start": "2026-12-09T06:00:00+01:00",
+  "end": "2026-12-09T07:00:00+01:00",
+  "summary": "Rorate / Eucharistiefeier im Kerzenschein mit Musik für Querflöte und Gitarre. Anschließend Frühstück im Gemeindehaus (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "4808a93abe4b06b1f8f1@gottesdienste-ics",
+  "start": "2026-12-10T18:00:00+01:00",
+  "end": "2026-12-10T19:00:00+01:00",
+  "summary": "Eucharistische Anbetung (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nUnsere Liebe Frau von Loreto\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "0c6e3dd2bbc66288f73e@gottesdienste-ics",
+  "start": "2026-12-11T08:30:00+01:00",
+  "end": "2026-12-11T09:30:00+01:00",
+  "summary": "Eucharistiefeier (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "d37f41c886ded1ce5f99@gottesdienste-ics",
+  "start": "2026-12-11T18:30:00+01:00",
+  "end": "2026-12-11T19:30:00+01:00",
+  "summary": "Abendmesse, anschl. Einzelsegen mit der Hl.-Blut-Reliquie und Segnung der Andachtsgegenstände (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "6cf9337de99f6e67f778@gottesdienste-ics",
+  "start": "2026-12-12T09:00:00+01:00",
+  "end": "2026-12-12T10:00:00+01:00",
+  "summary": "Beichtgelegenheit bis 11 Uhr (Marienkapelle) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "85168488ccbbeca0ee66@gottesdienste-ics",
+  "start": "2026-12-12T18:30:00+01:00",
+  "end": "2026-12-12T19:30:00+01:00",
+  "summary": "Vorabendmesse, mitgestaltet von der Maltesergruppe, musikalisch gestaltet mit einem Holzbläsertrio (Hl. Geist)",
   "location": "Hl. Geist",
   "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
  }
