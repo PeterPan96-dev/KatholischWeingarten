@@ -662,5 +662,141 @@
   "summary": "Vorabendmesse, mitgestaltet von der Maltesergruppe, musikalisch gestaltet mit einem Holzbläsertrio (Hl. Geist)",
   "location": "Hl. Geist",
   "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "23e306f688f7c1372e4f@gottesdienste-ics",
+  "start": "2026-12-13T09:00:00+01:00",
+  "end": "2026-12-13T10:00:00+01:00",
+  "summary": "Eucharistiefeier mit Musik für Oboe und Orgel mit Aussendung der Herbergssuche (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n3. Adventssonntag / Gaudete\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "43261e1152a01f6eec22@gottesdienste-ics",
+  "start": "2026-12-13T10:30:00+01:00",
+  "end": "2026-12-13T11:30:00+01:00",
+  "summary": "Kindergottesdienst (Marienkapelle) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n3. Adventssonntag / Gaudete\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "25a4e29387c292732dc7@gottesdienste-ics",
+  "start": "2026-12-13T10:30:00+01:00",
+  "end": "2026-12-13T11:30:00+01:00",
+  "summary": "Eltern-Kind-Segen (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n3. Adventssonntag / Gaudete\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "5017a1966281b08135d5@gottesdienste-ics",
+  "start": "2026-12-13T10:30:00+01:00",
+  "end": "2026-12-13T11:30:00+01:00",
+  "summary": "Wort-Gottes-Feier mit Kommunion (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\n3. Adventssonntag / Gaudete\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "09278a19b1bfbcdd44b5@gottesdienste-ics",
+  "start": "2026-12-13T16:00:00+01:00",
+  "end": "2026-12-13T17:00:00+01:00",
+  "summary": "Gottesdienst für verstorbene Kinder (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\n3. Adventssonntag / Gaudete\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "e47a7c97bed91b93ddaa@gottesdienste-ics",
+  "start": "2026-12-13T18:30:00+01:00",
+  "end": "2026-12-13T19:30:00+01:00",
+  "summary": "Abendmesse mit Musik für Gitarre und Querflöte. (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n3. Adventssonntag / Gaudete\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "39b5dcf3d447310f80a3@gottesdienste-ics",
+  "start": "2026-12-15T18:30:00+01:00",
+  "end": "2026-12-15T19:30:00+01:00",
+  "summary": "Abendmesse (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nSel. Carlo Steeb von Tübingen\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "8ebf40a58b14236dbbd8@gottesdienste-ics",
+  "start": "2026-12-15T18:30:00+01:00",
+  "end": "2026-12-15T19:30:00+01:00",
+  "summary": "Eucharistische Anbetung (Marienkapelle) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nSel. Carlo Steeb von Tübingen\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "71c4c42adee455ca1f34@gottesdienste-ics",
+  "start": "2026-12-16T18:30:00+01:00",
+  "end": "2026-12-16T19:30:00+01:00",
+  "summary": "Versöhnungsgottesdienst (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "54700c6be23e3b550baf@gottesdienste-ics",
+  "start": "2026-12-16T18:30:00+01:00",
+  "end": "2026-12-16T19:30:00+01:00",
+  "summary": "“After-Work-Adventsimpuls” (Marienkapelle) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "d111843c11dd21181a02@gottesdienste-ics",
+  "start": "2026-12-17T18:30:00+01:00",
+  "end": "2026-12-17T19:30:00+01:00",
+  "summary": "Taizé-Singen (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "2f99ca74d38b671210ae@gottesdienste-ics",
+  "start": "2026-12-18T08:30:00+01:00",
+  "end": "2026-12-18T09:30:00+01:00",
+  "summary": "Morgenlob, mitgestaltet von der Musikgruppe „Tau“ (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "cfd37908b18f3b23d926@gottesdienste-ics",
+  "start": "2026-12-18T18:30:00+01:00",
+  "end": "2026-12-18T19:30:00+01:00",
+  "summary": "Abendmesse, anschl. Einzelsegen mit der Hl.-Blut-Reliquie und Segnung der Andachtsgegenstände (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "9e2e176e1c07299b71a3@gottesdienste-ics",
+  "start": "2026-12-19T08:30:00+01:00",
+  "end": "2026-12-19T09:30:00+01:00",
+  "summary": "Eucharistiefeier (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "f797e58cf0b9b61d2185@gottesdienste-ics",
+  "start": "2026-12-19T09:00:00+01:00",
+  "end": "2026-12-19T10:00:00+01:00",
+  "summary": "Beichtgelegenheit bis 11 Uhr (Marienkapelle) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "4169a107cdc06e442737@gottesdienste-ics",
+  "start": "2026-12-19T15:00:00+01:00",
+  "end": "2026-12-19T16:00:00+01:00",
+  "summary": "Andacht für Trauernde (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "5513e651676003ce17c6@gottesdienste-ics",
+  "start": "2026-12-19T18:30:00+01:00",
+  "end": "2026-12-19T19:30:00+01:00",
+  "summary": "Wort-Gottes-Feier zum Sonntag mit Kommunion, mitgestaltet vom Alphorntrio Weingarten (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
  }
 ]
