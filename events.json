@@ -798,5 +798,501 @@
   "summary": "Wort-Gottes-Feier zum Sonntag mit Kommunion, mitgestaltet vom Alphorntrio Weingarten (Hl. Geist)",
   "location": "Hl. Geist",
   "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "a9ad423a544e79ea29d7@gottesdienste-ics",
+  "start": "2026-12-20T09:00:00+01:00",
+  "end": "2026-12-20T10:00:00+01:00",
+  "summary": "Eucharistiefeier (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n4. Adventssonntag\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "e56cdd4421457b836940@gottesdienste-ics",
+  "start": "2026-12-20T10:30:00+01:00",
+  "end": "2026-12-20T11:30:00+01:00",
+  "summary": "Eucharistiefeier mit dem Jugendblasorchester. Anschl. Stehcafé. (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\n4. Adventssonntag\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "87bdf19d6d361a800a17@gottesdienste-ics",
+  "start": "2026-12-20T12:00:00+01:00",
+  "end": "2026-12-20T13:00:00+01:00",
+  "summary": "Gottesdienst der eriträischen Gemeinde (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\n4. Adventssonntag\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "da61b2e95c859e670686@gottesdienste-ics",
+  "start": "2026-12-20T17:00:00+01:00",
+  "end": "2026-12-20T18:00:00+01:00",
+  "summary": "Konzert FUNtastik (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\n4. Adventssonntag\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "a8811d5e5a05c5abab44@gottesdienste-ics",
+  "start": "2026-12-20T18:30:00+01:00",
+  "end": "2026-12-20T19:30:00+01:00",
+  "summary": "Abendmesse mit Abschluss der Herberssuche. (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n4. Adventssonntag\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "5529a5f30bc30cf0c3d8@gottesdienste-ics",
+  "start": "2026-12-21T08:30:00+01:00",
+  "end": "2026-12-21T09:30:00+01:00",
+  "summary": "Schülergottesdienst der Talschule (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "34e1da778ad407a80183@gottesdienste-ics",
+  "start": "2026-12-22T07:30:00+01:00",
+  "end": "2026-12-22T08:30:00+01:00",
+  "summary": "Schülergottesdienst der Realschule (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "3fb4acf90baf861a274d@gottesdienste-ics",
+  "start": "2026-12-22T10:30:00+01:00",
+  "end": "2026-12-22T11:30:00+01:00",
+  "summary": "Schülergottesdienst der Geschwister-Scholl-Schule (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "471b84a3e8daa186928e@gottesdienste-ics",
+  "start": "2026-12-22T18:30:00+01:00",
+  "end": "2026-12-22T19:30:00+01:00",
+  "summary": "Abendmesse (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "1e0a16e153113445d465@gottesdienste-ics",
+  "start": "2026-12-22T18:30:00+01:00",
+  "end": "2026-12-22T19:30:00+01:00",
+  "summary": "Eucharistische Anbetung (Marienkapelle) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "9fd5e2e5f10d4ea079f8@gottesdienste-ics",
+  "start": "2026-12-23T18:30:00+01:00",
+  "end": "2026-12-23T19:30:00+01:00",
+  "summary": "Abendmesse (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "8bfa5350fb87f8d7473d@gottesdienste-ics",
+  "start": "2026-12-24T08:00:00+01:00",
+  "end": "2026-12-24T12:00:00+01:00",
+  "summary": "Beichtgelegenheit (Marienkapelle / 3 Beichtväter) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nHeilig Abend\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "8dade18735a0b9d664d5@gottesdienste-ics",
+  "start": "2026-12-24T15:00:00+01:00",
+  "end": "2026-12-24T16:00:00+01:00",
+  "summary": "Krippenfeier mit Spiel und Musik zum Weihnachtsevangelium (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nHeilig Abend\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "cb026a3b7c23e4fb2fb1@gottesdienste-ics",
+  "start": "2026-12-24T16:00:00+01:00",
+  "end": "2026-12-24T17:00:00+01:00",
+  "summary": "Krippenfeier für Familien (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nHeilig Abend\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "91a50f78d6cfbbe9f87d@gottesdienste-ics",
+  "start": "2026-12-24T16:30:00+01:00",
+  "end": "2026-12-24T17:30:00+01:00",
+  "summary": "Weihnachtsgottesdienst für Groß und Klein mit dem Kinderchor „Stimmbänder“ (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nHeilig Abend\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "86883f132b1b7b1d54d4@gottesdienste-ics",
+  "start": "2026-12-24T18:00:00+01:00",
+  "end": "2026-12-24T19:00:00+01:00",
+  "summary": "Christmette mit Elementen für Familien. Musikalisch mitgestaltet vom Bläserensemble „Young Brass“. (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nHeilig Abend\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "88a57d7826fd1f96183e@gottesdienste-ics",
+  "start": "2026-12-24T22:00:00+01:00",
+  "end": "2026-12-24T23:00:00+01:00",
+  "summary": "Festliches Engelamt mit Musik für Trompete und Orgel (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nHeilig Abend\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "663a4fce7244ac89ed09@gottesdienste-ics",
+  "start": "2026-12-25T10:30:00+01:00",
+  "end": "2026-12-25T11:30:00+01:00",
+  "summary": "Feierliches Hochamt (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nHochfest der Geburt des Herrn\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "5f986fee15827267c449@gottesdienste-ics",
+  "start": "2026-12-25T10:30:00+01:00",
+  "end": "2026-12-25T11:30:00+01:00",
+  "summary": "Feierliches Hochamt, der Basilikachor singt die Missa solemnis für Soli, Chor und Orchester von J.E. Eberlin, das Transeamus usque Bethlehem von J. Schnabel und O du fröhliche für Gemeinde, Chor und Orchester von Stephan Debeur (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nHochfest der Geburt des Herrn\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "47e4a1329f6616ca6ad2@gottesdienste-ics",
+  "start": "2026-12-25T18:30:00+01:00",
+  "end": "2026-12-25T19:30:00+01:00",
+  "summary": "Gesungene Weihnachtsvesper mit eucharistischem Segen (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nHochfest der Geburt des Herrn\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "04957e6cd53b3fc64b8e@gottesdienste-ics",
+  "start": "2026-12-26T09:00:00+01:00",
+  "end": "2026-12-26T10:00:00+01:00",
+  "summary": "Eucharistiefeier (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nHl. Stephanus, Zweiter Weihnachtsfeiertag\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "1c544071da573c4735ce@gottesdienste-ics",
+  "start": "2026-12-26T10:30:00+01:00",
+  "end": "2026-12-26T11:30:00+01:00",
+  "summary": "Eucharistiefeier (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nHl. Stephanus, Zweiter Weihnachtsfeiertag\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "f099a22abfc7c91b91bb@gottesdienste-ics",
+  "start": "2026-12-26T10:30:00+01:00",
+  "end": "2026-12-26T11:30:00+01:00",
+  "summary": "Eucharistiefeier (Adolf-Gröber-Haus)",
+  "location": "Adolf-Gröber-Haus",
+  "description": "Gottesdienste Weingarten – Adolf-Gröber-Haus\nHl. Stephanus, Zweiter Weihnachtsfeiertag\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "a8a959b531ae49a5b2da@gottesdienste-ics",
+  "start": "2026-12-27T09:00:00+01:00",
+  "end": "2026-12-27T10:00:00+01:00",
+  "summary": "Eucharistiefeier mit Segnung des Johannesweins (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nFest der Heiligen Familie\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "0f2bbce479b204e3148e@gottesdienste-ics",
+  "start": "2026-12-27T10:30:00+01:00",
+  "end": "2026-12-27T11:30:00+01:00",
+  "summary": "Kindersegnung (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nFest der Heiligen Familie\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "9fc4a734f61958828e13@gottesdienste-ics",
+  "start": "2026-12-27T10:30:00+01:00",
+  "end": "2026-12-27T11:30:00+01:00",
+  "summary": "Eucharistiefeier mit Segnung des Johannesweins (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nFest der Heiligen Familie\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "663610206b40a51f7f77@gottesdienste-ics",
+  "start": "2026-12-27T18:30:00+01:00",
+  "end": "2026-12-27T19:30:00+01:00",
+  "summary": "Abendmesse mit Segnung des Johannesweins (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nFest der Heiligen Familie\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "368c7807435d877b80ac@gottesdienste-ics",
+  "start": "2026-12-29T18:30:00+01:00",
+  "end": "2026-12-29T19:30:00+01:00",
+  "summary": "Abendmesse (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "6d48fc6cf27fe520872e@gottesdienste-ics",
+  "start": "2026-12-30T16:00:00+01:00",
+  "end": "2026-12-30T17:00:00+01:00",
+  "summary": "Eucharistiefeier im Haus Judith (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "52595d299faaaaeb1288@gottesdienste-ics",
+  "start": "2026-12-31T17:00:00+01:00",
+  "end": "2026-12-31T18:00:00+01:00",
+  "summary": "Gemeinsame Eucharistiefeier der Seelsorgeeinheit zum Jahresschluss (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nSilvester\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "f5424e3d565f98ecf248@gottesdienste-ics",
+  "start": "2026-12-31T23:00:00+01:00",
+  "end": "2027-01-01T00:00:00+01:00",
+  "summary": "Meditativer Nachklang zum Jahreswechsel Orgelmusik an der Gabler-Orgel (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nSilvester\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "a06c384f49d9cde71391@gottesdienste-ics",
+  "start": "2027-01-01T10:30:00+01:00",
+  "end": "2027-01-01T11:30:00+01:00",
+  "summary": "Eucharistiefeier mit Musik für Trompete und Orgel (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nNeujahr / Hochfest der Gottesmutter Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "2cd41cc2a408199cd729@gottesdienste-ics",
+  "start": "2027-01-01T17:00:00+01:00",
+  "end": "2027-01-01T18:00:00+01:00",
+  "summary": "Ökumenischer Gottesdienst mit Einzelsegen zum neuen Jahr (Ev. Stadtkirche)",
+  "location": "Ev. Stadtkirche",
+  "description": "Gottesdienste Weingarten – Ev. Stadtkirche\nNeujahr / Hochfest der Gottesmutter Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "8e67de8fa7070b693473@gottesdienste-ics",
+  "start": "2027-01-02T08:30:00+01:00",
+  "end": "2027-01-02T09:30:00+01:00",
+  "summary": "Eucharistiefeier (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nHl. Basilius der Große, Hl. Gregor von Nazianz\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "89b24bf3d7064d81357c@gottesdienste-ics",
+  "start": "2027-01-02T09:00:00+01:00",
+  "end": "2027-01-02T10:00:00+01:00",
+  "summary": "Beichtgelegenheit bis 10 Uhr (Marienkapelle) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nHl. Basilius der Große, Hl. Gregor von Nazianz\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "3795a6d6a36be7b0aaa1@gottesdienste-ics",
+  "start": "2027-01-02T13:30:00+01:00",
+  "end": "2027-01-02T14:30:00+01:00",
+  "summary": "Gemeinsame Aussendung aller Sternsinger der Seelsorgeeinheit (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nHl. Basilius der Große, Hl. Gregor von Nazianz\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "3d6cb052ab38838f06ac@gottesdienste-ics",
+  "start": "2027-01-02T15:00:00+01:00",
+  "end": "2027-01-02T16:00:00+01:00",
+  "summary": "Eucharistiefeier (Adolf-Gröber-Haus)",
+  "location": "Adolf-Gröber-Haus",
+  "description": "Gottesdienste Weingarten – Adolf-Gröber-Haus\nHl. Basilius der Große, Hl. Gregor von Nazianz\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "04cd1c7ae92651cf1061@gottesdienste-ics",
+  "start": "2027-01-02T18:30:00+01:00",
+  "end": "2027-01-02T19:30:00+01:00",
+  "summary": "Vorabendmesse (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nHl. Basilius der Große, Hl. Gregor von Nazianz\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "eb3414524cb71da9ca9f@gottesdienste-ics",
+  "start": "2027-01-03T09:00:00+01:00",
+  "end": "2027-01-03T10:00:00+01:00",
+  "summary": "Eucharistiefeier (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n2. Sonntag nach Weihnachten\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "15bfda8510b5078179e9@gottesdienste-ics",
+  "start": "2027-01-03T10:30:00+01:00",
+  "end": "2027-01-03T11:30:00+01:00",
+  "summary": "Eucharistiefeier (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\n2. Sonntag nach Weihnachten\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "c2ff677e36fef2e1aeb5@gottesdienste-ics",
+  "start": "2027-01-03T12:00:00+01:00",
+  "end": "2027-01-03T13:00:00+01:00",
+  "summary": "Gottesdienst der erträischen Gemeinde (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\n2. Sonntag nach Weihnachten\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "4ddfe10179edd5965c0e@gottesdienste-ics",
+  "start": "2027-01-03T18:30:00+01:00",
+  "end": "2027-01-03T19:30:00+01:00",
+  "summary": "Abendmesse (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\n2. Sonntag nach Weihnachten\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "06054f4a70b6f4c04650@gottesdienste-ics",
+  "start": "2027-01-05T18:30:00+01:00",
+  "end": "2027-01-05T19:30:00+01:00",
+  "summary": "Abendmesse (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "3b1b5389eb7fd796df35@gottesdienste-ics",
+  "start": "2027-01-06T10:30:00+01:00",
+  "end": "2027-01-06T11:30:00+01:00",
+  "summary": "Gemeinsame Eucharistiefeier der Seelsorgeeinheit mit den Sternsingern. (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nHochfest der Erscheinung des Herrn (Epiphanie)\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "30b32393807945d7fa46@gottesdienste-ics",
+  "start": "2027-01-06T18:30:00+01:00",
+  "end": "2027-01-06T19:30:00+01:00",
+  "summary": "Gesungene Vesper zu Epiphanie. Weihe des Dreikönigwassers und Segnung von Salz, Kreide und Weihrauch. (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nHochfest der Erscheinung des Herrn (Epiphanie)\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "44dbe627be025baedebe@gottesdienste-ics",
+  "start": "2027-01-08T08:30:00+01:00",
+  "end": "2027-01-08T09:30:00+01:00",
+  "summary": "Eucharistiefeier (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "be460f627187cf6c0c95@gottesdienste-ics",
+  "start": "2027-01-08T18:30:00+01:00",
+  "end": "2027-01-08T19:30:00+01:00",
+  "summary": "Abendmesse, anschl. Einzelsegen mit der Hl.-Blut-Reliquie und Segnung der Andachtsgegenstände (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "358d0f63f5a7b9edda83@gottesdienste-ics",
+  "start": "2027-01-09T08:30:00+01:00",
+  "end": "2027-01-09T09:30:00+01:00",
+  "summary": "Eucharistiefeier (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "8c97b0963499da8d1769@gottesdienste-ics",
+  "start": "2027-01-09T09:00:00+01:00",
+  "end": "2027-01-09T10:00:00+01:00",
+  "summary": "Beichtgelegenheit bis 10 Uhr (Marienkapelle) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "826033a1de0b9e078207@gottesdienste-ics",
+  "start": "2027-01-09T18:30:00+01:00",
+  "end": "2027-01-09T19:30:00+01:00",
+  "summary": "Vorabendmesse mit Vorstellung der Erstkommunionkinder aus Hl. Geist (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "68775dcc6c7c945bc338@gottesdienste-ics",
+  "start": "2027-01-10T09:00:00+01:00",
+  "end": "2027-01-10T10:00:00+01:00",
+  "summary": "Eucharistiefeier (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nFest der Taufe des Herrn / Ende der Weihnachtszeit\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "7bfae6410bbd91a94ed2@gottesdienste-ics",
+  "start": "2027-01-10T10:30:00+01:00",
+  "end": "2027-01-10T11:30:00+01:00",
+  "summary": "Eucharistiefeier mit Vorstellung der Erstkommunionkinder aus St. Maria (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nFest der Taufe des Herrn / Ende der Weihnachtszeit\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "acde50e385eaeefcb6e4@gottesdienste-ics",
+  "start": "2027-01-10T18:30:00+01:00",
+  "end": "2027-01-10T19:30:00+01:00",
+  "summary": "Abendmesse mit Vorstellung der Erstkommunionkinder aus St. Martin (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nFest der Taufe des Herrn / Ende der Weihnachtszeit\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "578c085539c21724cfa9@gottesdienste-ics",
+  "start": "2027-01-12T18:30:00+01:00",
+  "end": "2027-01-12T19:30:00+01:00",
+  "summary": "Abendmesse (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "41d68d905c9d97b0af74@gottesdienste-ics",
+  "start": "2027-01-12T18:30:00+01:00",
+  "end": "2027-01-12T19:30:00+01:00",
+  "summary": "Eucharistische Anbetung (Marienkapelle) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "716267b186962957cb39@gottesdienste-ics",
+  "start": "2027-01-13T18:30:00+01:00",
+  "end": "2027-01-13T19:30:00+01:00",
+  "summary": "Abendmesse (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "86ec5e9e3a7343d8c98c@gottesdienste-ics",
+  "start": "2027-01-14T18:00:00+01:00",
+  "end": "2027-01-14T19:00:00+01:00",
+  "summary": "Eucharistische Anbetung (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "7ceda98ef8c1803d313b@gottesdienste-ics",
+  "start": "2027-01-15T18:30:00+01:00",
+  "end": "2027-01-15T19:30:00+01:00",
+  "summary": "Abendmesse mit den Ehren- und Hauptamtlichen der Kirchengemeinde („Dankeabend“). (St. Maria)",
+  "location": "St. Maria",
+  "description": "Gottesdienste Weingarten – St. Maria\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "2467b33046225b36290a@gottesdienste-ics",
+  "start": "2027-01-15T18:30:00+01:00",
+  "end": "2027-01-15T19:30:00+01:00",
+  "summary": "Abendmesse, anschl. Einzelsegen mit der Hl.-Blut-Reliquie und Segnung der Andachtsgegenstände (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "7853155df6e5eac5c218@gottesdienste-ics",
+  "start": "2027-01-16T08:30:00+01:00",
+  "end": "2027-01-16T09:30:00+01:00",
+  "summary": "Eucharistiefeier (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "db11c4bd37f3a807d10e@gottesdienste-ics",
+  "start": "2027-01-16T09:00:00+01:00",
+  "end": "2027-01-16T10:00:00+01:00",
+  "summary": "Beichtgelegenheit bis 10 Uhr (Marienkapelle) (Basilika)",
+  "location": "Basilika",
+  "description": "Gottesdienste Weingarten – Basilika\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
+ },
+ {
+  "uid": "f6afd9985632cc658531@gottesdienste-ics",
+  "start": "2027-01-16T18:30:00+01:00",
+  "end": "2027-01-16T19:30:00+01:00",
+  "summary": "Vorabendmesse (Hl. Geist)",
+  "location": "Hl. Geist",
+  "description": "Gottesdienste Weingarten – Hl. Geist\nQuelle: https://katholisch-weingarten.de/gottesdienste/"
  }
 ]
